@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data States - CyberSec Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="/index.html">
+          <i class="bi bi-shield-lock-fill"></i> CyberSec Hub
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="/cia-triad.html">CIA Triad</a></li>
+            <li class="nav-item"><a class="nav-link active" href="/data-states.html">Data States</a></li>
+            <li class="nav-item"><a class="nav-link" href="/authentication.html">Authentication</a></li>
+            <li class="nav-item"><a class="nav-link" href="/passwords.html">Passwords</a></li>
+            <li class="nav-item"><a class="nav-link" href="/phishing.html">Phishing</a></li>
+            <li class="nav-item"><a class="nav-link" href="/social-engineering.html">Social Engineering</a></li>
+            <li class="nav-item"><a class="nav-link" href="/threats.html">Threats</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-header">
+      <div class="container">
+        <h1 class="page-title">The Three States of Data</h1>
+        <p class="page-subtitle">Data appears in three states</p>
+      </div>
+    </div>
+
+    <main class="content-page">
+      <div class="container">
+        <section class="content-section">
+          <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+              <h2 class="content-title">Data States Overview</h2>
+              <p class="content-text">Data exists in three states: at rest, in transit, and in use</p>
+              <p class="content-text">Having an understanding of these states helps you to better protect yourself against attacks</p>
+            </div>
+            <div class="col-lg-6">
+              <div class="image-container">
+                <img src="https://images.pexels.com/photos/1181354/pexels-photo-1181354.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Data storage and network infrastructure" class="content-image">
+                <div class="image-caption">Data flows through different states requiring various security measures</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row align-items-center mb-5">
+            <div class="col-lg-6 order-lg-2">
+              <h2 class="content-title">Data at Rest</h2>
+              <p class="content-text">Data at rest refers to data that is stationary in something like a hard disk or other storage device. This state is vulnerable to attacks that prey on stored information</p>
+              <ul class="content-list">
+                <li>Stored in hard disks, flash drives, CD-ROMS, etc</li>
+                <li>Secure access to your storage</li>
+                <li>Backup information</li>
+                <li>Physical security for storage devices</li>
+              </ul>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+              <div class="image-container">
+                <img src="https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Server storage systems" class="content-image">
+                <div class="image-caption">Data at rest requires encryption and physical security measures</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+              <h2 class="content-title">Data in Transit</h2>
+              <p class="content-text">Data in transit includes data that is being sent or recieved. It is suscestible to interception attacks, or eavesdropping</p>
+              <ul class="content-list">
+                <li>Encrypt your network and info</li>
+                <li>Use a VPN</li>
+                <li>Send files to trusted destinations</li>
+                <li>Use a secure network</li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <div class="image-container">
+                <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Network data transmission" class="content-image">
+                <div class="image-caption">Data in transit must be protected with strong encryption protocols</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-2">
+              <h2 class="content-title">Data in Use</h2>
+              <p class="content-text">Data in use is data that is being used in something like an application or software.</p>
+              <ul class="content-list">
+                <li>Use secure applications</li>
+                <li>Have memory encryption</li>
+              </ul>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+              <div class="image-container">
+                <img src="https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Computing and data processing" class="content-image">
+                <div class="image-caption">Data in use requires protection during active processing</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 CyberSec Hub. Educational purposes only.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
